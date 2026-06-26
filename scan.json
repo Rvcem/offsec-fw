@@ -1,0 +1,22 @@
+{
+  "target": "127.0.0.1",
+  "started_at": "2026-06-26T14:18:31.592201398-05:00",
+  "duration": "6.249352074s",
+  "hosts": [
+    {
+      "ip": "127.0.0.1",
+      "hostname": "localhost",
+      "state": "up",
+      "ports": [
+        {
+          "number": 8888,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "http",
+          "product": "SimpleHTTPServer",
+          "version": "0.6"
+        }
+      ]
+    }
+  ]
+}
